@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bilembo factory</title>
+  <meta name="description" content="Nous transformons les idées en solutions numériques accessibles et utiles pour l'Afrique : éducation, contenus, cloud, produits concrets comme Bilembo Factory." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior:smooth; }
+    body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial; }
+  </style>
+</head>
+<body class="bg-neutral-50 text-neutral-800">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 backdrop-blur bg-white/70 border-b border-neutral-200">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <span class="inline-flex h-9 w-9 items-center justify-center rounded-2xl bg-neutral-900 text-white font-bold">
+          <img src="/image/Sans titre-4-Récupéré.jpg" alt="logo" class="h-9 w-9 object-cover rounded-full"></span>
+        <div class="leading-tight">
+          <p class="font-semibold">Bilembo Factory</p>
+          <p class="text-xs text-neutral-500">RCCM · CD/KNG/RCCM/25-A-05929</p>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#projets" class="hover:text-neutral-900 text-neutral-600">Projets</a>
+        <a href="#services" class="hover:text-neutral-900 text-neutral-600">Services</a>
+        <a href="#valeurs" class="hover:text-neutral-900 text-neutral-600">Valeurs</a>
+        <a href="#invest" class="hover:text-neutral-900 text-neutral-600">Investisseurs</a>
+        <a href="#contact" class="hover:text-neutral-900 text-neutral-600">Contact</a>
+      </nav>
+      <a href="#contact" class="inline-flex items-center gap-2  bg-neutral-900 text-white px-4 py-2 text-sm font-medium shadow-sm hover:shadow transition shadow-lg">Nous contacter</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-blue-900 via-sky-500 to-pink-500">
+    <div class="absolute inset-0">
+      <!-- Remplacez l'image ci-dessous par une bannière de l'événement -->
+      <img src="/image/16.jpg" alt="Formation" class="h-full w-full object-cover" />
+      <div class="absolute inset-0 bg-gradient-to-tr from-black/70 via-black/40 to-transparent"></div>
+    </div>
+    <div class="relative max-w-7xl mx-auto px-4 py-28 md:py-40">
+      <div class="max-w-2xl text-white">
+        <p class="uppercase tracking-widest text-xs text-white/80">Numérique · Éducation · Industrie</p>
+        <h1 class="text-3xl md:text-5xl font-extrabold leading-tight mt-2">Engagé pour Soutenir et innover dans l'éducation </h1>
+        <p class="text-white/90 mt-4 md:text-lg">Nous distribuons la meilleure qualité des craies produites par des jeunes Kinois et nous organisons depuis 2021 le programme d'ateliers et jeux-concours entre écoles abonnées denommé <strong>Prix Songa Ngangu</strong></p>
+        
+      </div>
+    </div>
+  </section>
+
+  <section class="justify-center">
+    <div class="mt-6 flex flex-wrap gap-3 grid justify-center">
+          <a href="#projets" class="inline-flex items-center justify-center rounded-2xl shadow-lg bg-white text-neutral-900 px-5 py-3 font-semibold shadow-sm hover:shadow transition">Découvrir nos projets</a>
+          <a href="#invest" class="inline-flex items-center justify-center rounded-2xl bg-black ring-1 ring-white/30 text-white px-5 py-3 font-medium hover:bg-white/20 transition">Devenir partenaire</a>
+        </div>
+  </section>
+
+  <!-- Social proof / chiffres -->
+  <section class="border-b border-neutral-200 bg-white text-center p-8">
+    <h2 class="text-5xl font-bold p-4">Notre impact</h2>
+    <div class="grid lg:flex max-w-7xl mx-auto px-4 py-6  gap-10 text-center justify-center">
+      <div class="content-center w-60 h-60 rounded-full bg-gradient-to-tr from-sky-300 to-pink-200"><p class="text-8xl font-extrabold">100</p><p class="text-sm text-neutral-600">projets numériques</p></div>
+      <div class="content-center  w-60 h-60 rounded-full bg-gradient-to-tr from-sky-300 to-pink-200"><p class="text-8xl font-extrabold">50 </p><p class="text-2xl font-extrabold">secteurs</p>
+        <p class="text-sm text-neutral-600">Num · Indust ·Edtech</p></div>
+      <div class="content-center  w-60 h-60 rounded-full bg-gradient-to-tr from-sky-300 to-pink-200"><p class="text-8xl font-extrabold">50</p><p class="text-2xl font-extrabold">écoles</p>
+        <p class="text-sm text-neutral-600">Impactées · Servies</p></div>
+    </div>
+  </section>
+
+  <!-- Projets -->
+  <section id="projets" class=" mx-auto px-4 py-12 bg-gradient-to-tr from-sky-300 to-pink-200">
+    <div class="flex items-end justify-between gap-4">
+      <div>
+        <h2 class="text-2xl md:text-3xl font-extrabold">Projets & Réalisations</h2>
+        <p class="text-neutral-600 mt-1">Nos sélections les plus récentes</p>
+      </div>
+      <div class="flex items-center gap-2">
+        <input id="search" type="text" placeholder="Recherchez rapidement par secteur" class="w-52 md:w-72 rounded-2xl border border-neutral-300 px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-neutral-900/20" />
+      </div>
+    </div>
+
+    <div id="grid" class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <!-- Carte Projet 1 -->
+      <article class="group rounded-2xl overflow-hidden border border-neutral-200 bg-white" data-tags="industrie education production craie bilembo factory made in rdc">
+        <div class="relative aspect-[16/9] overflow-hidden">
+          <img src="/image/BOX.jpg" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" alt="Bilembo Factory" />
+          <span class="absolute left-2 top-2 text-xs rounded-full bg-white/90 px-2 py-1">Industrie</span>
+        </div>
+        <div class="p-4">
+          <h3 class="font-semibold">Craie SongaNgangu — Usine de craies</h3>
+          <p class="text-sm text-neutral-600 mt-1">Production locale de craies scolaires. Distribution auprès d'écoles et ONG.</p>
+          <div class="mt-3 flex items-center justify-between text-sm">
+            <a href="#" class="text-neutral-900 underline underline-offset-4">Commander</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Carte Projet 6 -->
+      <article class="group rounded-2xl overflow-hidden border border-neutral-200 bg-white" data-tags="hackathon innovation unesco simplon jeunesse kinshasa rdc">
+        <div class="relative aspect-[16/9] overflow-hidden">
+          <img src="/image/12.jpg" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" alt="Hackathon" />
+          <span class="absolute left-2 top-2 text-xs rounded-full bg-white/90 px-2 py-1">Education</span>
+        </div>
+        <div class="p-4">
+          <h3 class="font-semibold">Atélier & JeuxConcours  — Prix SongaNgangu</h3>
+          <p class="text-sm text-neutral-600 mt-1">Nous organisons chaque année depuis 2021 le jeux concours intersclaire de  lecteure, épellation et culture génerale;
+             qui opposent les élèves des différentes écoles partenaires dans le but de les initier à la prise de parole en public et succiter le goût d'apprentissage de manière ludique.</p>
+          <div class="mt-3 flex items-center justify-between text-sm">
+            <span class="text-neutral-500">Rôle : mentor · orga</span>
+            <a href="#" class="text-neutral-900 underline underline-offset-4">Voir les moments</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="group rounded-2xl overflow-hidden border border-neutral-200 bg-white" data-tags="education galerie cloud vercel senghor cote d'ivoire photos">
+        <div class="relative aspect-[16/9] overflow-hidden">
+          <img src="/image/galerie sengor.jpg" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" alt="Galerie en ligne" />
+          <span class="absolute left-2 top-2 text-xs rounded-full bg-white/90 px-2 py-1">Numérique</span>
+        </div>
+        <div class="p-4">
+          <h3 class="font-semibold">Galerie en ligne Alumni — Senghor</h3>
+          <p class="text-sm text-neutral-600 mt-1">Plateforme de téléchargement de médias et mise en avant des services.</p>
+          <div class="mt-3 flex items-center justify-between text-sm">
+            <span class="text-neutral-500">Alumini · Senghor · RDC</span>
+            <a href="#" class="text-neutral-900 underline underline-offset-4">Voir le site</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Carte Projet 2 -->
+      <article class="group rounded-2xl overflow-hidden border border-neutral-200 bg-white" data-tags="education app lmd suivi academique mobile firebase rd congo">
+        <div class="relative aspect-[16/9] overflow-hidden">
+          <img src="/image/ed.jpg" class="h-full w-full object-cover transition duration-300 group-hover:scale-105" alt="Suivi académique" />
+          <span class="absolute left-2 top-2 text-xs rounded-full bg-white/90 px-2 py-1">Numérique</span>
+        </div>
+        <div class="p-4">
+          <h3 class="font-semibold">Solution EMI — Educaccess</h3>
+          <p class="text-sm text-neutral-600 mt-1">Prototype mobile pour répondre aux défis liés à la formation et l'éducation actuels que rencontre les apprenants.</p>
+          <div class="mt-3 flex items-center justify-between text-sm">
+            <span class="text-neutral-500">Hackathon Global MLI · UNESCO</span>
+            <a href="#" class="text-neutral-900 underline underline-offset-4">Voir la démo</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Carte Projet 3 -->
+      
+      
+      
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="bg-white border-t border-b border-neutral-200">
+    <div class="max-w-7xl mx-auto px-4 py-12">
+      <h2 class="text-2xl md:text-3xl font-extrabold">Ce que nous faisons</h2>
+      <p class="text-neutral-600 mt-1">Des offres simples, orientées résultats.</p>
+      <div class="mt-6 grid gap-4 md:grid-cols-3">
+        <div class="rounded-2xl border border-neutral-200 p-5 bg-gradient-to-tr from-sky-300 to-pink-200">
+          <h3 class="font-semibold">Développement Web & Mobile</h3>
+          <p class="text-sm text-neutral-600 mt-1">Sites vitrines, app éducatives, portails médias. SEO & performance.</p>
+          <ul class="mt-3 text-sm list-disc list-inside text-neutral-700">
+            <li>Stack moderne (Next.js / Flutter)</li>
+            <li>Déploiement cloud (Vercel / Firebase)</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl border border-neutral-200 p-5 bg-gradient-to-tr from-sky-300 to-pink-200">
+          <h3 class="font-semibold">Contenus & Social Media</h3>
+          <p class="text-sm text-neutral-600 mt-1">Galeries, aftermovies, templates publi. Optimisation LinkedIn.</p>
+          <ul class="mt-3 text-sm list-disc list-inside text-neutral-700">
+            <li>Lignes éditoriales</li>
+            <li>Kits visuels</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl border border-neutral-200 p-5 bg-gradient-to-tr from-sky-300 to-pink-200s">
+          <h3 class="font-semibold">IA & Outils Collaboratifs</h3>
+          <p class="text-sm text-neutral-600 mt-1">Automatisation, prompts, formation. Intégration métier.</p>
+          <ul class="mt-3 text-sm list-disc list-inside text-neutral-700">
+            <li>Ateliers pratiques</li>
+            <li>Prototypage rapide</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Valeurs / Vision -->
+  <section id="valeurs" class=" mx-auto px-4 py-12 bg-gradient-to-br from-sky-100 to-white">
+    <div class="grid md:grid-cols-2 gap-6 items-start">
+      <div class="rounded-2xl border border-neutral-200 p-6 bg-neutral-50 shadow-lg">
+        <h3 class="font-semibold text-lg">Notre vision</h3>
+        <p class="text-neutral-700 mt-2">Rendre le numérique <strong>simple</strong>, <strong>utile</strong> et <strong>accessible</strong> pour les écoles, PME et communautés en Afrique.</p>
+        <div class="mt-4 grid gap-3 sm:grid-cols-2">
+          <div class="rounded-2xl bg-white border border-neutral-200 p-4"><p class="text-sm text-neutral-600">Ancrage</p><p class="font-semibold">Kinshasa · RDC</p></div>
+          <div class="rounded-2xl bg-white border border-neutral-200 p-4"><p class="text-sm text-neutral-600">Ouverture</p><p class="font-semibold">Partenariats Afrique & diaspora</p></div>
+        </div>
+      </div>
+      <div class="rounded-2xl border border-neutral-200 p-6 bg-neutral-50 shadow-lg">
+        <h3 class="font-semibold text-lg">Impact</h3>
+        <ul class="mt-3 space-y-2 text-sm text-neutral-700">
+          <li class="rounded-xl bg-white border border-neutral-200 p-3">Des contenus pédagogiques utilisés dans des ateliers et écoles.</li>
+          <li class="rounded-xl bg-white border border-neutral-200 p-3">Une usine locale qui soutient l'éducation par le produit.</li>
+          <li class="rounded-xl bg-white border border-neutral-200 p-3">Des solutions cloud qui réduisent les coûts et le temps.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Investisseurs / Partenaires -->
+  <section id="invest" class="bg-white border-t border-b border-neutral-200">
+    <div class="max-w-7xl mx-auto px-4 py-12">
+      <div class="grid md:grid-cols-[1.2fr_1fr] gap-8 items-start">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-extrabold">Investisseurs & Partenaires</h2>
+          <p class="text-neutral-700 mt-2">Nous structurons une offre mixte : produits concrets (Bilembo) + plateformes numériques scalable (galeries, édu-tech). Nous recherchons des partenaires pour accélérer la distribution, standardiser nos process et scaler sur le cloud.</p>
+          <ul class="mt-4 text-sm text-neutral-700 space-y-2">
+            <li>• Go-to-market éducation (RDC, CI, Afrique francophone)</li>
+            <li>• Infrastructure cloud : Vercel, Firebase/Supabase, Cloudinary</li>
+            <li>• KPI : utilisateurs actifs, écoles/PME servies, coûts unitaires</li>
+          </ul>
+          <div class="mt-6 flex gap-3">
+            <a href="#contact" class="rounded-2xl bg-neutral-900 text-white px-5 py-3 font-semibold">Nous contacter</a>
+            <a href="#" class="rounded-2xl shadow-lg bg-gradient-to-tr from-sky-300 to-pink-200 px-5 py-3 font-semibold border border-neutral-200">Télécharger le deck (PDF)</a>
+          </div>
+        </div>
+        <div class="rounded-2xl border border-neutral-200 p-6 bg-neutral-50">
+          <h3 class="font-semibold">Faits saillants</h3>
+          <dl class="mt-3 grid grid-cols-2 gap-3 text-sm">
+            <div class="rounded-xl bg-white border border-neutral-200 p-4"><dt class="text-neutral-500">CAC estimé</dt><dd class="font-semibold">Bas (réseaux/partenariats)</dd></div>
+            <div class="rounded-xl bg-white border border-neutral-200 p-4"><dt class="text-neutral-500">Capex</dt><dd class="font-semibold">Minimal (cloud)</dd></div>
+            <div class="rounded-xl bg-white border border-neutral-200 p-4"><dt class="text-neutral-500">Marge</dt><dd class="font-semibold">Élevée (SaaS/services)</dd></div>
+            <div class="rounded-xl bg-white border border-neutral-200 p-4"><dt class="text-neutral-500">Impact</dt><dd class="font-semibold">Éducation & emploi</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class=" mx-auto px-4 py-12 bg-gradient-to-tr from-sky-300 to-pink-200">
+    <div class="grid md:grid-cols-2 gap-8">
+      <div>
+        <h2 class="text-2xl md:text-3xl font-extrabold">Travaillons ensemble</h2>
+        <p class="text-neutral-600 mt-1">Expliquez votre besoin, nous revenons avec une proposition simple et claire.</p>
+        <div class="mt-4 rounded-2xl bg-neutral-100 p-4">
+          <p class="text-sm text-neutral-700"><span class="font-semibold">Email :</span> robertmafuta2@gmail.com</p>
+          <p class="text-sm text-neutral-700"><span class="font-semibold">Téléphone :</span> +243 838 451 285</p>
+          <p class="text-sm text-neutral-700"><span class="font-semibold">Adresse :</span> Ngaliema / Sillikin Village</p>
+        </div>
+      </div>
+      <form id="contactForm" class="grid gap-4">
+        <input name="nom" required type="text" placeholder="Nom complet" class="rounded-2xl border border-neutral-300 px-4 py-2" />
+        <input name="email" required type="email" placeholder="Email" class="rounded-2xl border border-neutral-300 px-4 py-2" />
+        <input name="entreprise" type="text" placeholder="Entreprise (optionnel)" class="rounded-2xl border border-neutral-300 px-4 py-2" />
+        <textarea name="message" required rows="4" placeholder="Votre message" class="rounded-2xl border border-neutral-300 px-4 py-2"></textarea>
+        <button class="rounded-2xl bg-neutral-900 text-white px-5 py-3 font-semibold">Envoyer</button>
+        <p id="contactMsg" class="text-sm text-green-700 hidden">Merci, message envoyé !</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-neutral-200 bg-white">
+    <div class="max-w-7xl mx-auto px-4 py-8 text-sm text-neutral-600 flex flex-col md:flex-row items-center justify-between gap-3">
+      <p>© <span id="year"></span> RBM. Tous droits réservés.</p>
+      <div class="flex items-center gap-4">
+        <a href="#projets" class="hover:text-neutral-900">Projets |</a>
+        <a href="#services" class="hover:text-neutral-900">Services |</a>
+        <a href="#invest" class="hover:text-neutral-900">Investisseurs |</a>
+        <a href="#contact" class="hover:text-neutral-900">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Année dynamique
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Filtre projets
+    const search = document.getElementById('search');
+    const cards = Array.from(document.querySelectorAll('#grid article'));
+    search?.addEventListener('input', (e) => {
+      const q = e.target.value.toLowerCase();
+      cards.forEach(c => {
+        const tags = (c.getAttribute('data-tags')||'').toLowerCase();
+        const text = c.innerText.toLowerCase();
+        c.style.display = (tags.includes(q) || text.includes(q)) ? '' : 'none';
+      });
+    });
+
+    // Faux envoi de contact (à remplacer par Formspree, Google Forms ou backend)
+    const contactForm = document.getElementById('contactForm');
+    const contactMsg = document.getElementById('contactMsg');
+    contactForm?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      contactMsg.classList.remove('hidden');
+      contactForm.reset();
+    });
+  </script>
+</body>
+</html>
